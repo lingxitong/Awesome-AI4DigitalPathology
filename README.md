@@ -218,6 +218,7 @@ This repository aims to:
 - **SMMILe** — SMMILe enables accurate spatial quantification in digital pathology using MIL. [![Paper](https://img.shields.io/badge/Paper-Nature%20Cancer%202025-1f77b4.svg)](https://www.nature.com/articles/s43018-025-01060-8)
 - **InSituVision-AI** — attention-MIL predicting microvascular decoupling and osimertinib PFS from routine H&E WSIs. [![Paper](https://img.shields.io/badge/Paper-Zenodo%202026-6A5ACD.svg)](https://doi.org/10.5281/zenodo.23621924) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/Lukecele/spatial-he-vision-study4)
 - **MIL_BASELINE** — unified implementation hub for pathology MIL methods. [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/lingxitong/MIL_BASELINE)
+- **AI Science Tracker** — open CC BY 4.0 catalog of AI-enabled medical results, including computational pathology, each with source paper, date and evidence level. [![Website](https://img.shields.io/badge/Website-AI%20Science%20Tracker-ffb6c1.svg)](https://aisciencetracker.org/profiles/field-medicine.html)
 - **MIL-Lab** — standardized MIL library with pretrained slide models. [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/mahmoodlab/MIL-Lab)
 - **MIL Tutorial** — hands-on tutorial for pathology MIL pipelines. [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/guillaumejaume/mil-tutorial)
 
