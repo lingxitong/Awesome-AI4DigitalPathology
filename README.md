@@ -92,6 +92,7 @@ This repository aims to:
 - **Pathology in the Era of Generative AI**. [![Paper](https://img.shields.io/badge/Paper-Lancet%20Digit%20Health%202024-1f77b4.svg)](https://www.thelancet.com/journals/landig/article/PIIS2589-7500%2824%2900157-2/fulltext)
 - **Artificial Intelligence in Pathology**. [![Paper](https://img.shields.io/badge/Paper-Ann%20Rev%20Biomed%20Data%20Sci%202025-1f77b4.svg)](https://www.annualreviews.org/content/journals/10.1146/annurev-biodatasci-103123-095814)
 - **AI and Digital Tools in Cancer Pathology**. [![Paper](https://img.shields.io/badge/Paper-Lancet%20Digit%20Health%202025-1f77b4.svg)](https://www.thelancet.com/journals/landig/article/PIIS2589-7500%2825%2900115-3/fulltext)
+- **Advances in Multiple Instance Learning for Whole Slide Image Analysis: Techniques, Challenges, and Future Directions**. [![Paper](https://img.shields.io/badge/Paper-arXiv%202024-6A5ACD.svg)](https://arxiv.org/abs/2408.09476)
 ---
 
 ## Digital Slide Scanners and File Formats
@@ -102,6 +103,7 @@ This repository aims to:
 - **opensdpc** — Python library for processing SDPC whole-slide images. [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/WonderLandxD/opensdpc)
 - **Bio-Formats** — library for reading and converting microscopy formats. [![Paper](https://img.shields.io/badge/Paper-Nat%20Methods%202010-1f77b4.svg)](https://www.nature.com/articles/nmeth.1426) [![Website](https://img.shields.io/badge/Website-OME-ffb6c1.svg)](https://www.openmicroscopy.org/bio-formats/)
 - **DICOM WSI** — standard for digital pathology image interoperability. [![Paper](https://img.shields.io/badge/Paper-JDI%202018-1f77b4.svg)](https://link.springer.com/article/10.1007/s10278-017-0034-3) [![Website](https://img.shields.io/badge/Website-NEMA-ffb6c1.svg)](https://dicom.nema.org/dicom/dicomwsi/)
+- **WISE** — lossless compression framework for gigapixel whole-slide images. [![Paper](https://img.shields.io/badge/Paper-CVPR%202025-d62728.svg)](https://arxiv.org/abs/2503.18074)
 ---
 
 ## Datasets and Benchmarks
@@ -217,6 +219,7 @@ This repository aims to:
 - **Flow-MIL** — normalizing-flow latent feature space for WSI classification. [![Paper](https://img.shields.io/badge/Paper-ICCV%202025-d62728.svg)](https://openaccess.thecvf.com/content/ICCV2025/html/Ma_Flow-MIL_Constructing_Highly-expressive_Latent_Feature_Space_For_Whole_Slide_Image_ICCV_2025_paper.html)
 - **SMMILe** — SMMILe enables accurate spatial quantification in digital pathology using MIL. [![Paper](https://img.shields.io/badge/Paper-Nature%20Cancer%202025-1f77b4.svg)](https://www.nature.com/articles/s43018-025-01060-8)
 - **InSituVision-AI** — attention-MIL predicting microvascular decoupling and osimertinib PFS from routine H&E WSIs. [![Paper](https://img.shields.io/badge/Paper-Zenodo%202026-6A5ACD.svg)](https://doi.org/10.5281/zenodo.23621924) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/Lukecele/spatial-he-vision-study4)
+- **BAHOP** — similarity-based basin hopping for fast hyper-parameter search in WSI classification. [![Paper](https://img.shields.io/badge/Paper-ICASSP%202026-d62728.svg)](https://arxiv.org/abs/2404.11161)
 - **MIL_BASELINE** — unified implementation hub for pathology MIL methods. [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/lingxitong/MIL_BASELINE)
 - **MIL-Lab** — standardized MIL library with pretrained slide models. [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/mahmoodlab/MIL-Lab)
 - **MIL Tutorial** — hands-on tutorial for pathology MIL pipelines. [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/guillaumejaume/mil-tutorial)
