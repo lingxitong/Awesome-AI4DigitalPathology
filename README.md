@@ -528,6 +528,7 @@ This repository aims to:
 - **MLLM-HWSI** — holistic WSI MLLM analysis. [![Paper](https://img.shields.io/badge/Paper-arXiv%202026-6A5ACD.svg)](https://arxiv.org/abs/2603.23067)
 - **PBSBench** — pathology slide VL benchmark. [![Paper](https://img.shields.io/badge/Paper-arXiv%202026-6A5ACD.svg)](https://arxiv.org/abs/2604.17570)
 - **BEACON** — Bayesian evidence acquisition agent for WSI reasoning. [![Paper](https://img.shields.io/badge/Paper-arXiv%202026-6A5ACD.svg)](https://arxiv.org/abs/2608.05757) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/bryanwong17/BEACON)
+- **BayesPath** — reliability-aware Bayesian reasoning agent for WSIs. [![Paper](https://img.shields.io/badge/Paper-arXiv%202026-6A5ACD.svg)](https://arxiv.org/abs/2611.33935) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/bryanwong17/BayesPath)
 - **CONCH v1.5** — upgraded pathology VLM encoder. [![HuggingFace](https://img.shields.io/badge/HuggingFace-Model-yellow.svg)](https://huggingface.co/MahmoodLab/conchv1_5)
 - **MLLM4BioMed** — biomedical MLLM paper tracker. [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/ncbi-nlp/MLLM4BioMed)
 
