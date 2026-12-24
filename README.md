@@ -452,6 +452,7 @@ This repository aims to:
 
 <em>Vision-language models, multimodal large models, and pathology agents for report generation, reasoning, and interactive diagnosis.</em>
 
+- **BayesPath** — reliability-aware Bayesian reasoning agent for WSIs. [![Paper](https://img.shields.io/badge/Paper-arXiv%202026-6A5ACD.svg)](https://arxiv.org/abs/2611.33935) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/bryanwong17/BayesPath)
 - **PathVQA** — pathology VQA benchmark. [![Paper](https://img.shields.io/badge/Paper-CVPRW%202020-d62728.svg)](https://arxiv.org/abs/2003.10286)
 - **TraP-VQA** — transformer-based pathology VQA. [![Paper](https://img.shields.io/badge/Paper-IEEE%20JBHI%202022-1f77b4.svg)](https://ieeexplore.ieee.org/document/9733299)
 - **MI-Zero** — zero-shot WSI transfer. [![Paper](https://img.shields.io/badge/Paper-CVPR%202023-d62728.svg)](https://openaccess.thecvf.com/content/CVPR2023/html/Lu_Visual_Language_Pretrained_Multiple_Instance_Zero-Shot_Transfer_for_Histopathology_Images_CVPR_2023_paper.html) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/mahmoodlab/MI-Zero)
@@ -528,7 +529,6 @@ This repository aims to:
 - **MLLM-HWSI** — holistic WSI MLLM analysis. [![Paper](https://img.shields.io/badge/Paper-arXiv%202026-6A5ACD.svg)](https://arxiv.org/abs/2603.23067)
 - **PBSBench** — pathology slide VL benchmark. [![Paper](https://img.shields.io/badge/Paper-arXiv%202026-6A5ACD.svg)](https://arxiv.org/abs/2604.17570)
 - **BEACON** — Bayesian evidence acquisition agent for WSI reasoning. [![Paper](https://img.shields.io/badge/Paper-arXiv%202026-6A5ACD.svg)](https://arxiv.org/abs/2608.05757) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/bryanwong17/BEACON)
-- **BayesPath** — reliability-aware Bayesian reasoning agent for WSIs. [![Paper](https://img.shields.io/badge/Paper-arXiv%202026-6A5ACD.svg)](https://arxiv.org/abs/2611.33935) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/bryanwong17/BayesPath)
 - **CONCH v1.5** — upgraded pathology VLM encoder. [![HuggingFace](https://img.shields.io/badge/HuggingFace-Model-yellow.svg)](https://huggingface.co/MahmoodLab/conchv1_5)
 - **MLLM4BioMed** — biomedical MLLM paper tracker. [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/ncbi-nlp/MLLM4BioMed)
 
