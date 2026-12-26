@@ -453,6 +453,7 @@ This repository aims to:
 
 <em>Vision-language models, multimodal large models, and pathology agents for report generation, reasoning, and interactive diagnosis.</em>
 
+- **LAMMI-Pathology** — tool-centric bottom-up LVLM-agent framework for molecularly informed computational pathology. [![Paper](https://img.shields.io/badge/Paper-AAAI%202027%20Oral-d62728.svg)](https://arxiv.org/abs/2602.18773) [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-ffcc00.svg)](https://huggingface.co/datasets/Hoyant-Su/LAMMI)
 - **BayesPath** — reliability-aware Bayesian reasoning agent for WSIs. [![Paper](https://img.shields.io/badge/Paper-arXiv%202026-6A5ACD.svg)](https://arxiv.org/abs/2611.33935) [![Code](https://img.shields.io/badge/Code-GitHub-green.svg)](https://github.com/bryanwong17/BayesPath)
 - **PathVQA** — pathology VQA benchmark. [![Paper](https://img.shields.io/badge/Paper-CVPRW%202020-d62728.svg)](https://arxiv.org/abs/2003.10286)
 - **TraP-VQA** — transformer-based pathology VQA. [![Paper](https://img.shields.io/badge/Paper-IEEE%20JBHI%202022-1f77b4.svg)](https://ieeexplore.ieee.org/document/9733299)
